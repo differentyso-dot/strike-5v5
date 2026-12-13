@@ -48,7 +48,7 @@ jobs:
           cp "$HOME/.config/godot/editor_settings-4.tres" "$HOME/.config/godot/editor_settings-${GODOT_VERSION}.tres"
 
       - name: Extrair o projeto
-        run: unzip -q strike_godot(5).zip
+        run: unzip -q "strike_godot (5).zip"
 
       - name: Importar recursos
         working-directory: strike
